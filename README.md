@@ -1,5 +1,5 @@
-# Security-Documentation
-A collection of security policies, vulnerability disclosure processes, and templates for future projects. 
+# Website-Security-Engineering-Knowledge-Base
+A comprehensive reference library for secure website architecture, web application security, infrastructure hardening, security headers, browser protections, and deployment security.
 
 ## Contents 
 | File | Purpose | 
